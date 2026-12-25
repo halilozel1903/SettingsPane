@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/halilozel1903/SettingsPane/actions/workflows/ci.yml"><img src="https://github.com/halilozel1903/SettingsPane/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/Swift-6.2-F05138?logo=swift&logoColor=white" alt="Swift 6.2">
+  <img src="https://img.shields.io/badge/Swift-6.2%2B-F05138?logo=swift&logoColor=white" alt="Swift 6.2 or newer">
   <img src="https://img.shields.io/badge/macOS-14%2B-000000?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/SPM-compatible-brightgreen" alt="Swift Package Manager">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT License"></a>
@@ -25,7 +25,7 @@ Settings {
 
 ## Screenshots
 
-Captured by CI from *Notchly*, the made-up notch utility in the example project, on macOS 26.
+Captured by CI from *Notchly*, the made-up notch utility in the example project, on macOS 27.
 
 | Toolbar style: General | Toolbar style: Appearance |
 | :---: | :---: |
@@ -62,7 +62,7 @@ Or add it to `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/halilozel1903/SettingsPane", from: "1.0.0")
+    .package(url: "https://github.com/halilozel1903/SettingsPane", from: "1.1.0")
 ]
 ```
 
@@ -236,7 +236,7 @@ Launch with `-screenshot general`, `appearance`, `sidebar` or `advanced` to open
 
 ## Requirements
 
-- Xcode 26 or later (Swift 6.2 toolchain)
+- Xcode 26 or later (Swift 6.2 or newer); built and tested with Xcode 27 and Swift 6.4
 - macOS 14+
 
 ## Contributing
